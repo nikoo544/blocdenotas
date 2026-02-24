@@ -7,4 +7,12 @@ La extensión en la que se guardan los archivos es “.txt”.
 # Entorno de desarrollo
 Java 8.1, JDK 12.1, entorno de desarrollo NetBeans 11.
 
+# Versión Web
+Este proyecto puede ejecutarse directamente en el navegador gracias a CheerpJ.
+
+Para ver la versión web:
+1. Asegúrate de que GitHub Pages esté habilitado en la configuración del repositorio.
+2. Accede a `https://<tu-usuario>.github.io/blocdenotas/`
+
+La implementación utiliza el directorio `docs/` y GitHub Actions para el despliegue automático.
 
